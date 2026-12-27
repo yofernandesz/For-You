@@ -1,0 +1,40 @@
+export const ALBUM = [
+  { titulo: 'Na frente do espelho', fotos: [
+    [2, 960, 1280, 'Nós dois no espelho do elevador, eu escondido no seu ombro'],
+    [7, 960, 1280, 'Abraçados no shopping, embaixo do teto de vidro'],
+    [16, 960, 1280, 'De testa colada, você com o vestido de borboletas'],
+    [9, 720, 1280, 'No espelho do banheiro de azulejo azul'],
+    [27, 960, 1280, 'Você de vestido vermelho e eu te abraçando'],
+    [8, 960, 1280, 'Você fazendo biquinho e eu olhando pra você'],
+    [30, 960, 1280, 'Juntinhos na loja, você de vestido florido'],
+    [20, 960, 1280, 'Os dois de preto no corredor de casa'],
+    [32, 960, 1280, 'No espelho, do lado do cacto'],
+    [5, 1280, 720, 'Deitados com a camisa do Corinthians, no lençol de borboletas'],
+    [29, 853, 1280, 'Desenho de nós dois com a camisa do Corinthians e borboletas no fundo'] ] },
+  { titulo: 'De dia', fotos: [
+    [10, 960, 1280, 'Beijo na beira da estrada, com a lua no céu azul'],
+    [19, 853, 1280, 'Você me dando um beijo no rosto, sentados no rio'],
+    [15, 959, 1280, 'Sorrindo embaixo da árvore no fim da tarde'],
+    [1, 720, 1280, 'Nós dois na frente da parede laranja'],
+    [17, 959, 1280, 'Na praça, você na frente e eu atrás'],
+    [28, 960, 1280, 'Embaixo do telhado de madeira'],
+    [26, 720, 1280, 'Você sorrindo abraçada em mim'],
+    [34, 959, 1280, 'Cabelo ao vento na viagem'],
+    [36, 853, 1280, 'No carro, com o sol no seu rosto'] ] },
+  { titulo: 'De noite', fotos: [
+    [24, 960, 1280, 'Abraçados na frente do jardim iluminado, você de vestido violeta'],
+    [25, 960, 1280, 'Nos olhando de pertinho no jardim, à noite'],
+    [14, 960, 1280, 'Na festa, você segurando a rosa vermelha'],
+    [11, 720, 1280, 'Sorrindo na praça à noite'],
+    [13, 853, 1280, 'Sorrindo na arquibancada da festa'],
+    [12, 960, 1280, 'Fazendo biquinho com um espetinho de chocolate'],
+    [22, 959, 1280, 'Eu te dando um beijo no rosto'],
+    [6, 720, 1280, 'Os dois de roxo na frente do prédio'],
+    [18, 959, 1280, 'Selfie de cabelo ao vento'],
+    [21, 720, 1280, 'De rosto colado na festa'] ] },
+];
+export const PARES = [
+  [23, 31, '50% 60%', '50% 50%', 'O beijo na ponte'],
+  [7, 33, '38% 50%', '50% 50%', 'O passeio no shopping'],
+  [4, 35, '50% 60%', '50% 50%', 'O jantar'],
+];

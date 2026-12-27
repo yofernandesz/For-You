@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Seu presente 💜</title>
+<meta name="description" content="Esse presente é exclusivamente seu.">
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<meta name="theme-color" content="#1b1440">
+<meta property="og:title" content="Seu presente 💜">
+<meta property="og:description" content="Esse presente é exclusivamente seu.">
+<meta property="og:image" content="https://yofernandesz.github.io/For-You/assets/capa.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>💜</text></svg>">
+<link rel="preload" href="assets/fontes/kalnia.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilo.css">
+<script>document.documentElement.className = 'js embrulhado'</script>
+</head>
+<body>
+
+<div id="embrulho" class="embrulho">
+  <canvas id="cetim" aria-hidden="true"></canvas>
+  <p class="cartao">Esse presente é exclusivamente seu!</p>
+  <button id="laco" class="laco" aria-label="Puxar a fita e abrir o presente">
+    <svg viewBox="-200 -130 400 400" aria-hidden="true">
+      <defs>
+        <linearGradient id="fitaA" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#ff86b7"/><stop offset=".35" stop-color="#e0347f"/>
+          <stop offset=".6" stop-color="#ff6fa9"/><stop offset="1" stop-color="#a3155a"/>
+        </linearGradient>
+        <linearGradient id="fitaB" x1="1" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f7679f"/><stop offset=".4" stop-color="#c9236c"/>
+          <stop offset=".65" stop-color="#ff7db1"/><stop offset="1" stop-color="#8d0f4b"/>
+        </linearGradient>
+        <linearGradient id="dentro" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#5c0732"/><stop offset="1" stop-color="#a8195d"/>
+        </linearGradient>
+        <filter id="sombra" x="-30%" y="-30%" width="160%" height="170%">
+          <feDropShadow dx="0" dy="9" stdDeviation="9" flood-color="#12082e" flood-opacity=".55"/>
+        </filter>
+      </defs>
+      <g id="desenho-laco" filter="url(#sombra)"></g>
+    </svg>
+    <span>Puxe a fita</span>
+  </button>
+  <p class="espero">Espero que goste 💜</p>
+</div>
+
+<div id="borboletas" aria-hidden="true"></div>
+
+<main id="presente">
+
+  <header class="abertura">
+    <h1>Te amo minha gatinha</h1>
+    <img src="assets/fotos/23.webp" width="960" height="1280" alt="Nós dois nos beijando na ponte, à noite, entre as primaveras. Você de vestido violeta.">
+  </header>
+
+  <section class="lua" aria-labelledby="t-lua">
+    <figure>
+      <canvas id="lua" width="560" height="560" role="img" aria-label="Lua crescente, com cerca de 64% do disco iluminado"></canvas>
+      <figcaption>A lua daquela noite</figcaption>
+    </figure>
+    <div class="tempo">
+      <h2 id="t-lua">Te amo desde 17 de fevereiro de 2024, às 19h20</h2>
+      <p id="contagem" class="contagem"></p>
+      <p id="relogio" class="relogio"></p>
+      <p id="proximo" class="proximo"></p>
+    </div>
+  </section>
+
+  <section class="album" id="album" aria-label="Nossas fotos"></section>
+
+  <section class="desenhos" aria-labelledby="t-desenhos">
+    <div class="texto">
+      <h2 id="t-desenhos">A gente até em desenho</h2>
+      <p>Arraste em cima de cada foto.</p>
+    </div>
+    <div class="pares" id="pares"></div>
+  </section>
+
+  <section class="carta" aria-label="Carta">
+    <div class="papel">
+      <p class="saudacao">Oi minha Princesa, gostou do presente?</p>
+      <p>É bobinho mas é de todo meu coração pra você, saiba que eu amo cada detalhe em você, cada detalhe da sua personalidade.</p>
+      <p>Obrigado por tudo que já fez por mim, pode sempre contar comigo pra tudo que precisar, você é o evento mais lindo e gentil da minha vida, quero muito te amar, casar com você e ter uma família com você!</p>
+      <p class="fecho">Te amo e Te vivo.</p>
+      <p class="assina">Ass: Pe 💜</p>
+    </div>
+  </section>
+
+  <footer class="fim">
+    <div>
+      <h2>You Are In Love</h2>
+      <p>A música que tocava aqui na primeira versão. O piano faz silêncio quando você abrir.</p>
+      <p class="ouvir">
+        <a data-musica href="https://open.spotify.com/search/You%20Are%20In%20Love%20Taylor%27s%20Version" target="_blank" rel="noopener noreferrer">Ouvir no Spotify</a>
+        <a data-musica href="https://www.youtube.com/results?search_query=Taylor+Swift+You+Are+In+Love+Taylor%27s+Version" target="_blank" rel="noopener noreferrer">Ouvir no YouTube</a>
+      </p>
+    </div>
+    <button id="reembrulhar" class="botao">Embrulhar de novo</button>
+  </footer>
+</main>
+
+<div class="tocador" id="tocador" role="group" aria-label="Trilha sonora">
+  <button id="tocar" aria-label="Pausar a música"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="icone" d=""/></svg></button>
+  <p><span id="faixa"></span><small id="autor"></small></p>
+  <button id="proxima" aria-label="Próxima música"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l10 7-10 7zM17 5h2.5v14H17z"/></svg></button>
+</div>
+
+<dialog id="visor" aria-label="Foto ampliada">
+  <img id="visor-foto" alt="">
+  <button class="fechar" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="antes" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="depois" aria-label="Próxima foto"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+</dialog>
+
+<audio id="som" preload="none"></audio>
+<script type="module" src="js/principal.js"></script>
+</body>
+</html>
